@@ -1,0 +1,14 @@
+.circle{
+  height: 100px;
+  width: 100px;
+  background-image: url(./images.jpeg);
+  background-size: cover;
+  border-radius: 50%;
+  position: relative;
+  left:  6px;
+  top: -100px;
+  opacity: 0.4;
+  margin: 0 auto -85px auto;
+  
+
+} 
